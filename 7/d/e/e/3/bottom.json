@@ -6,7 +6,7 @@
     "17723968-1793407034": 1794178453,
     "204c1edf-1784521008": 1784827275,
     "225004-1779585276": 1781212471,
-    "276991-1795999161": 1796020303,
+    "276991-1795999161": 1796051299,
     "29871-1790124812": 1790711677,
     "3066c959-1787964591": 1788410391,
     "32102130-1789433917": 1789484125,
@@ -30,7 +30,7 @@
     "17723968-1793407034": 14,
     "204c1edf-1784521008": 1,
     "225004-1779585276": 1,
-    "276991-1795999161": 2,
+    "276991-1795999161": 3,
     "29871-1790124812": 8,
     "3066c959-1787964591": 6,
     "32102130-1789433917": 1,
@@ -88,7 +88,7 @@
       "messages": [
         "Traceback (most recent call last):\n  File \"/opt/conda-forge-bot/conda_forge_tick/container_cli.py\", line 115, in _run_bot_task\n    data = func(attrs=attrs, **kwargs)\n  File \"/opt/conda-forge-bot/conda_forge_tick/container_cli.py\", line 230, in _migrate_feedstock\n    data = run_migration_local(\n        migrator=migrator,\n    ...<4 lines>...\n        **kwargs,\n    )\n  File \"/opt/conda-forge-bot/conda_forge_tick/migration_runner.py\", line 265, in run_migration_local\n    data[\"migrate_return_value\"] = migrator.migrate(\n                                   ~~~~~~~~~~~~~~~~^\n        recipe_dir, feedstock_ctx.attrs, **kwargs\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/conda-forge-bot/conda_forge_tick/migrators/version.py\", line 301, in migrate\n    raise VersionMigrationError(\n    ...<4 lines>...\n    )\nconda_forge_tick.migrators.version.VersionMigrationError: The recipe did not change in the version migration, a URL did not hash, or there is jinja2 syntax the bot cannot handle!\n\nPlease check the URLs in your recipe with version '276991-1795999161' to make sure they exist!\n\nWe also found the following errors:\n\n - could not hash URL template 'https://github.com/ClementTsang/bottom/archive/{{ version }}.tar.gz'\n\n"
       ],
-      "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/46365417282"
+      "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/46439087568"
     },
     "29871-1790124812": {
       "base_branch": "main",
