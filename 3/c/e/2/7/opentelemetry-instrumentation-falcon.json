@@ -2,10 +2,10 @@
   "bad": false,
   "new_version": "0.66b3",
   "new_version_attempt_ts": {
-    "0.66b3": 1796276143
+    "0.66b3": 1796301329
   },
   "new_version_attempts": {
-    "0.66b3": 1.3999999999999997
+    "0.66b3": 1.5999999999999994
   },
   "new_version_errors": {
     "0.66b3": {
@@ -14,7 +14,7 @@
       "messages": [
         "linux_64_: Cannot solve the request because of: No candidates were found for opentelemetry-instrumentation-wsgi 0.66b3.*.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/47034798733'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/47100350961'>bot CI job</a>)"
     }
   }
 }
