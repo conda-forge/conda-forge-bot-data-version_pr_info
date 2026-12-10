@@ -2,10 +2,12 @@
   "bad": false,
   "new_version": "0.64.0",
   "new_version_attempt_ts": {
-    "0.62.2": 1786328336
+    "0.62.2": 1786328336,
+    "0.64.0": 1796927898
   },
   "new_version_attempts": {
-    "0.62.2": 2
+    "0.62.2": 2,
+    "0.64.0": 1
   },
   "new_version_errors": {
     "0.62.2": {
