@@ -1,7 +1,11 @@
 {
   "bad": false,
   "new_version": "13.620.70",
-  "new_version_attempt_ts": {},
-  "new_version_attempts": {},
+  "new_version_attempt_ts": {
+    "13.620.70": 1796922293
+  },
+  "new_version_attempts": {
+    "13.620.70": 1
+  },
   "new_version_errors": {}
 }
