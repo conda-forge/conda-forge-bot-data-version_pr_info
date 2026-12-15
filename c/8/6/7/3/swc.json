@@ -66,7 +66,7 @@
     "86.0.1": 1796606160,
     "86.0.2": 1797229560,
     "87.0.0": 1797291073,
-    "87.0.1": 1797337732
+    "87.0.1": 1797361830
   },
   "new_version_attempts": {
     "68.0.6": 4,
@@ -133,7 +133,7 @@
     "86.0.1": 4,
     "86.0.2": 6,
     "87.0.0": 2,
-    "87.0.1": 1
+    "87.0.1": 2
   },
   "new_version_errors": {
     "68.0.6": {
@@ -654,7 +654,7 @@
       "messages": [
         "Traceback (most recent call last):\n  File \"/opt/conda-forge-bot/conda_forge_tick/container_cli.py\", line 114, in _run_bot_task\n    data = func(attrs=attrs, **kwargs)\n  File \"/opt/conda-forge-bot/conda_forge_tick/container_cli.py\", line 229, in _migrate_feedstock\n    data = run_migration_local(\n        migrator=migrator,\n    ...<4 lines>...\n        **kwargs,\n    )\n  File \"/opt/conda-forge-bot/conda_forge_tick/migration_runner.py\", line 264, in run_migration_local\n    data[\"migrate_return_value\"] = migrator.migrate(\n                                   ~~~~~~~~~~~~~~~~^\n        recipe_dir, feedstock_ctx.attrs, **kwargs\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/conda-forge-bot/conda_forge_tick/migrators/version.py\", line 301, in migrate\n    raise VersionMigrationError(\n    ...<4 lines>...\n    )\nconda_forge_tick.migrators.version.VersionMigrationError: The recipe did not change in the version migration, a URL did not hash, or there is jinja2 syntax the bot cannot handle!\n\nPlease check the URLs in your recipe with version '87.0.1' to make sure they exist!\n\nWe also found the following errors:\n\n - could not hash URL template 'https://github.com/swc-project/swc/archive/v{{ version }}.tar.gz'\n\n"
       ],
-      "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/49528887741"
+      "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/49619074824"
     }
   }
 }
