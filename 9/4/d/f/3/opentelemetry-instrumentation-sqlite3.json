@@ -3,11 +3,11 @@
   "new_version": "0.67b2",
   "new_version_attempt_ts": {
     "0.67b0": 1796433445,
-    "0.67b2": 1797634140
+    "0.67b2": 1797661048
   },
   "new_version_attempts": {
     "0.67b0": 0.19999999999999996,
-    "0.67b2": 1.1999999999999997
+    "0.67b2": 1.3999999999999997
   },
   "new_version_errors": {
     "0.67b0": {
@@ -24,7 +24,7 @@
       "messages": [
         "linux_64_: Cannot solve the request because of: No candidates were found for opentelemetry-instrumentation 0.67b2.*.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50400870819'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50451303306'>bot CI job</a>)"
     }
   }
 }
