@@ -5,13 +5,13 @@
     "9.3.0": 1792400880,
     "9.3.2": 1794970333,
     "9.3.3": 1795729973,
-    "9.4.0": 1797656669
+    "9.4.0": 1797677607
   },
   "new_version_attempts": {
     "9.3.0": 6.800000000000004,
     "9.3.2": 5.200000000000002,
     "9.3.3": 3.4000000000000012,
-    "9.4.0": 0.5999999999999999
+    "9.4.0": 0.7999999999999998
   },
   "new_version_errors": {
     "9.3.0": {
@@ -56,7 +56,7 @@
         "osx_64_: Cannot solve the request because of: No candidates were found for ijar 9.4.0.*.\n",
         "osx_arm64_: Cannot solve the request because of: No candidates were found for ijar 9.4.0.*.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50443038791'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50472747324'>bot CI job</a>)"
     }
   }
 }
