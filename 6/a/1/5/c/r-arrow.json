@@ -2,10 +2,12 @@
   "bad": false,
   "new_version": "27.0.0",
   "new_version_attempt_ts": {
-    "25.0.1": 1792972021
+    "25.0.1": 1792972021,
+    "27.0.0": 1797881693
   },
   "new_version_attempts": {
-    "25.0.1": 8.0
+    "25.0.1": 8.0,
+    "27.0.0": 0.19999999999999996
   },
   "new_version_errors": {
     "25.0.1": {
@@ -24,6 +26,23 @@
         "win_64_r_base4.5: Cannot solve the request because of: No candidates were found for libarrow-acero 25.0.1.*.\n"
       ],
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/40245683921'>bot CI job</a>)"
+    },
+    "27.0.0": {
+      "base_branch": "main",
+      "kind": "not-solvable",
+      "messages": [
+        "linux_64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "linux_64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "linux_aarch64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "linux_aarch64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "osx_64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "osx_64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "osx_arm64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "osx_arm64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "win_64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
+        "win_64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n"
+      ],
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50872843762'>bot CI job</a>)"
     }
   }
 }
