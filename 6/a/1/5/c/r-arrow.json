@@ -3,11 +3,11 @@
   "new_version": "27.0.0",
   "new_version_attempt_ts": {
     "25.0.1": 1792972021,
-    "27.0.0": 1798010527
+    "27.0.0": 1798039142
   },
   "new_version_attempts": {
     "25.0.1": 8.0,
-    "27.0.0": 1.5999999999999994
+    "27.0.0": 1.7999999999999996
   },
   "new_version_errors": {
     "25.0.1": {
@@ -42,7 +42,7 @@
         "win_64_r_base4.5: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n",
         "win_64_r_base4.6: Cannot solve the request because of: No candidates were found for libparquet 27.0.0.*.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51261100675'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51332613618'>bot CI job</a>)"
     }
   }
 }
