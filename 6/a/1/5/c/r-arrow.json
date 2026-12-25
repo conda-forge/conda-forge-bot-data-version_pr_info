@@ -3,11 +3,11 @@
   "new_version": "27.0.0",
   "new_version_attempt_ts": {
     "25.0.1": 1792972021,
-    "27.0.0": 1798138231
+    "27.0.0": 1798176992
   },
   "new_version_attempts": {
     "25.0.1": 8.0,
-    "27.0.0": 2.4000000000000004
+    "27.0.0": 2.6000000000000005
   },
   "new_version_errors": {
     "25.0.1": {
@@ -42,7 +42,7 @@
         "win_64_r_base4.5: Cannot solve the request because of: No candidates were found for libarrow-compute 27.0.0.*.\n",
         "win_64_r_base4.6: Cannot solve the request because of: No candidates were found for libarrow-compute 27.0.0.*.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51539018505'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51614878018'>bot CI job</a>)"
     }
   }
 }
